@@ -3,702 +3,789 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Silas HAKUZWIMANA — Portfolio</title>
+    <title>Silas HAKUZWIMANA — Full-Stack Software Engineer</title>
+    <meta
+      name="description"
+      content="Silas HAKUZWIMANA is a full-stack software engineer in Kigali (React, TypeScript, Python/Django, FastAPI, PostgreSQL) and a Computer Engineering student at the University of Rwanda — CST."
+    />
+    <meta name="author" content="Silas HAKUZWIMANA" />
+    <meta name="theme-color" content="#0a0c0f" />
+    <link rel="canonical" href="https://silas-portfolio-sooty.vercel.app/" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Silas HAKUZWIMANA — Full-Stack Software Engineer" />
+    <meta
+      property="og:description"
+      content="Projects, experience and certifications of Silas HAKUZWIMANA, full-stack software engineer in Kigali, Rwanda."
+    />
+    <meta property="og:url" content="https://silas-portfolio-sooty.vercel.app/" />
+    <meta name="twitter:card" content="summary" />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0c0f'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23e8edf5'%3ESH%3C/text%3E%3Ccircle cx='50' cy='46' r='4' fill='%2300e5a0'/%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="/css/portfolio-css.css" />
+    <link rel="stylesheet" href="css/portfolio-css.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Silas HAKUZWIMANA",
+        "jobTitle": "Full-Stack Software Engineer",
+        "url": "https://silas-portfolio-sooty.vercel.app/",
+        "email": "mailto:hakusilas@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Kigali", "addressCountry": "RW" },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Rwanda — College of Science and Technology"
+        },
+        "sameAs": [
+          "https://github.com/SilasHakuzwimana",
+          "https://www.linkedin.com/in/silashakuzwimana"
+        ]
+      }
+    </script>
   </head>
   <body>
-    <!-- NAV -->
-    <nav>
-      <div class="nav-logo">SH<span>.</span></div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#stack">Stack</a></li>
-        <li><a href="#projects">Work</a></li>
-        <li><a href="#cases">Case Studies</a></li>
-      </ul>
-      <a href="#contact" class="nav-cta">Start a Conversation</a>
-    </nav>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- HERO -->
-    <section id="hero">
-      <div class="hero-grid-bg"></div>
-      <div class="hero-glow"></div>
-      <div class="hero-glow2"></div>
-      <div class="hero-badge">
-        UR-CST · Computer & Software Engineering · Year III
-      </div>
-      <h1 class="hero-headline">
-        Engineering Systems<br />
-        That <span class="accent">Scale.</span><br />
-        Networks That <span class="accent2">Endure.</span>
-      </h1>
-      <p class="hero-sub">
-        Silas HAKUZWIMANA — Full-Stack Software Engineer & Network
-        Infrastructure Specialist. I design and deliver end-to-end digital
-        solutions that merge secure enterprise networking with modern software
-        architecture.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-primary">View My Work</a>
-        <a href="#contact" class="btn-secondary">Engage My Services</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat-item">
-          <span class="stat-num">5+</span>
-          <span class="stat-label">Live Systems Deployed</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num">95%</span>
-          <span class="stat-label">Student Success Rate Achieved</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num">CCNA</span>
-          <span class="stat-label">I · II · III Certified</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-num">3×</span>
-          <span class="stat-label">Infrastructure Capacity Gains</span>
-        </div>
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- ABOUT -->
-    <section id="about">
-      <div class="section-label">Who I Am</div>
-      <h2 class="section-title">Where Engineering<br />Meets Strategy</h2>
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>
-            I am a
-            <strong
-              >Year III Computer & Software Engineering student at the
-              University of Rwanda - College of Science and Technology
-              (CST)</strong
-            >, and I build things that matter. My work sits at the intersection
-            of full-stack software development and enterprise network
-            infrastructure — a combination rare in the Rwandan tech market and
-            powerful in the hands of a single solutions provider.
-          </p>
-          <p>
-            My career path took an uncommon route. Before writing a line of
-            production code, I stood in front of students as an
-            <strong
-              >acting Physics and Mathematics teacher at GS
-              Kagasa/Ngeruka</strong
-            >
-            and
-            <strong
-              >acting Entrepreneurship and General Studies and Communication
-              Studies (GS&CS) teacher at GS Mareba</strong
-            >. That role sharpened skills no IDE can teach: breaking complex
-            systems into learnable components, holding a classroom's attention
-            with clarity, and leading by example. When I identified that the
-            school's administrative inefficiencies were costing student
-            outcomes, I didn't wait — I built the
-            <span class="highlight">GS Mareba IMS</span>, a full digital
-            management system that helped push the school's success rate to
-            <span class="highlight">97%</span> and
-            <span class="highlight">95%</span> respectively.
-          </p>
-          <p>
-            As <strong>Class Representative at UR-CST</strong>, I translate that
-            same instinct — seeing systemic gaps and closing them — into student
-            governance and peer advocacy. I am not just an engineer; I am an
-            architect of better systems, whether those systems are networks,
-            software, or organizations.
-          </p>
-          <div class="cert-strip">
-            <span class="cert-badge">CCNA I — Routing Fundamentals</span>
-            <span class="cert-badge">CCNA II — Switching & VLANs</span>
-            <span class="cert-badge">CCNA III — Enterprise Networking</span>
-          </div>
-        </div>
-        <div class="about-traits">
-          <div class="trait-card">
-            <div class="trait-icon">⚙️</div>
-            <div class="trait-text">
-              <h4>Systems Thinker</h4>
-              <p>
-                Every solution I architect addresses root causes, not symptoms.
-                I trace problems to their source — whether in a routing table or
-                a database schema — and engineer fixes that scale.
-              </p>
-            </div>
-          </div>
-          <div class="trait-card">
-            <div class="trait-icon">🔐</div>
-            <div class="trait-text">
-              <h4>Security-First Engineer</h4>
-              <p>
-                With CCNA III-level network security expertise applied alongside
-                application-layer development, I provide 360° protection — from
-                VPNs and IPsec configurations to CSRF-hardened Laravel APIs.
-              </p>
-            </div>
-          </div>
-          <div class="trait-card">
-            <div class="trait-icon">🎯</div>
-            <div class="trait-text">
-              <h4>Dual-Domain Specialist</h4>
-              <p>
-                Most engineers choose either software or networking. I chose
-                both. This gives my clients something rare: a single trusted
-                partner who can audit their network, rebuild their stack, and
-                secure the entire ecosystem.
-              </p>
-            </div>
-          </div>
-          <div class="trait-card">
-            <div class="trait-icon">🧭</div>
-            <div class="trait-text">
-              <h4>Community-Driven Builder</h4>
-              <p>
-                From a school classroom to a university council chamber, I
-                understand that great technology must serve real people. I build
-                with empathy, deploy with precision, and measure success in
-                human outcomes.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- STACK -->
-    <section id="stack">
-      <div class="section-label">Technical Capabilities</div>
-      <h2 class="section-title">The Engineering Stack</h2>
-      <p class="section-desc">
-        A dual-domain foundation spanning modern web development and enterprise
-        network infrastructure.
-      </p>
-      <div class="stack-grid">
-        <div class="stack-card">
-          <div class="stack-cat">Engineering / Frontend</div>
-          <div class="stack-title">UI & Client Interfaces</div>
-          <div class="tech-tags">
-            <span class="tech-tag">Vue.js</span>
-            <span class="tech-tag">React.js</span>
-            <span class="tech-tag">Flutter</span>
-            <span class="tech-tag">Tailwind CSS</span>
-            <span class="tech-tag">Bootstrap</span>
-            <span class="tech-tag">RESTful APIs</span>
-          </div>
-        </div>
-        <div class="stack-card">
-          <div class="stack-cat">Engineering / Backend</div>
-          <div class="stack-title">Server & Application Logic</div>
-          <div class="tech-tags">
-            <span class="tech-tag">Laravel</span>
-            <span class="tech-tag">Django</span>
-            <span class="tech-tag">Spring Boot</span>
-            <span class="tech-tag">Node.js</span>
-            <span class="tech-tag">PHP</span>
-            <span class="tech-tag">DSA</span>
-          </div>
-        </div>
-        <div class="stack-card net">
-          <div class="stack-cat">Infrastructure / Networking</div>
-          <div class="stack-title">Network Architecture</div>
-          <div class="tech-tags">
-            <span class="tech-tag">OSPF Routing</span>
-            <span class="tech-tag">VLANs</span>
-            <span class="tech-tag">IPsec / VPNs</span>
-            <span class="tech-tag">Enterprise WAN</span>
-            <span class="tech-tag">Network Security</span>
-            <span class="tech-tag">SDN</span>
-          </div>
-        </div>
-        <div class="stack-card net">
-          <div class="stack-cat">Infrastructure / DevOps</div>
-          <div class="stack-title">Systems & Toolchain</div>
-          <div class="tech-tags">
-            <span class="tech-tag">Docker</span>
-            <span class="tech-tag">Git</span>
-            <span class="tech-tag">Linux</span>
-            <span class="tech-tag">CI/CD</span>
-            <span class="tech-tag">Cisco IOS</span>
-          </div>
-        </div>
-        <div class="stack-card data">
-          <div class="stack-cat">Data / Persistence</div>
-          <div class="stack-title">Database Engineering</div>
-          <div class="tech-tags">
-            <span class="tech-tag">PostgreSQL</span>
-            <span class="tech-tag">MySQL</span>
-            <span class="tech-tag">MongoDB</span>
-            <span class="tech-tag">Eloquent ORM</span>
-            <span class="tech-tag">SQL Optimization</span>
-          </div>
-        </div>
-        <div class="stack-card data">
-          <div class="stack-cat">Architecture / Design</div>
-          <div class="stack-title">Solution Design</div>
-          <div class="tech-tags">
-            <span class="tech-tag">System Architecture</span>
-            <span class="tech-tag">API Design</span>
-            <span class="tech-tag">Security Audits</span>
-            <span class="tech-tag">Modular Systems</span>
-            <span class="tech-tag">SME Consulting</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- PROJECTS -->
-    <section id="projects">
-      <div class="section-label">Work & Impact</div>
-      <h2 class="section-title">Deployed Solutions</h2>
-      <p class="section-desc">
-        Each engagement represents a real organizational challenge, solved
-        through purpose-built engineering.
-      </p>
-      <div class="projects-list">
-        <div class="project-card">
-          <div>
-            <div class="proj-number">01 / LOGISTICS</div>
-            <div class="proj-title">Online Transport System (OTS)</div>
-            <p class="proj-desc">
-              A production-grade logistics platform that eliminated manual
-              vehicle scheduling across a fleet network. Architected with a
-              modular Laravel backend and a reactive Vue.js dashboard, the
-              system applies DSA-optimized routing algorithms to maintain
-              sub-second query response times as operational data scales.
-              RESTful API endpoints enable future integration with mobile apps
-              and third-party GPS tracking services.
-            </p>
-            <div class="proj-meta">
-              <span class="proj-tag">Laravel</span>
-              <span class="proj-tag">Vue.js</span>
-              <span class="proj-tag">PostgreSQL</span>
-              <span class="proj-tag">REST APIs</span>
-              <span class="proj-tag">DSA Optimization</span>
-            </div>
-            <div class="proj-impact">
-              <strong>100%</strong> digital scheduling automation · Sub-second
-              query performance · Enterprise-grade auth layer
-            </div>
-          </div>
-          <div class="proj-right">
-            <div class="proj-role">
-              Lead Systems Architect<br />& Backend Developer
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div>
-            <div class="proj-number">02 / EDUCATION</div>
-            <div class="proj-title">GS Mareba Internal Management System</div>
-            <p class="proj-desc">
-              Identified and resolved a systemic data fragmentation crisis in a
-              secondary school environment. Designed and built a centralized IMS
-              using PHP and a relational MySQL schema to unify student
-              performance records, attendance logs, and administrative
-              reporting. The system's data-driven mentorship module directly
-              enabled measurable improvements in academic outcomes, validated by
-              a 95% end-of-term success rate.
-            </p>
-            <div class="proj-meta">
-              <span class="proj-tag">PHP</span>
-              <span class="proj-tag">MySQL</span>
-              <span class="proj-tag">Bootstrap</span>
-              <span class="proj-tag">CRUD Engine</span>
-            </div>
-            <div class="proj-impact">
-              <strong>95%</strong> student success rate achieved · Eliminated
-              paper-based records · Real-time performance dashboards
-            </div>
-          </div>
-          <div class="proj-right">
-            <div class="proj-role">
-              Lead Developer &<br />Educational Consultant
-            </div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div>
-            <div class="proj-number">03 / COMMUNITY</div>
-            <div class="proj-title">Mass Reader Scheduler</div>
-            <p class="proj-desc">
-              A secure coordination platform demonstrating that even niche
-              community workflows benefit from professional engineering. Built a
-              scheduling engine with automated rotation logic, an embedded
-              real-time chat module for volunteer coordination, and a push
-              notification system to eliminate missed assignments. Security was
-              treated as a first-class concern throughout the architecture — not
-              an afterthought.
-            </p>
-            <div class="proj-meta">
-              <span class="proj-tag">Web Technologies</span>
-              <span class="proj-tag">Real-Time Chat</span>
-              <span class="proj-tag">Notification Engine</span>
-              <span class="proj-tag">Secure API</span>
-            </div>
-            <div class="proj-impact">
-              <strong>Zero</strong> missed assignments after deployment ·
-              Automated scheduling · Security-first architecture
-            </div>
-          </div>
-          <div class="proj-right">
-            <div class="proj-role">Full-Stack Developer</div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div>
-            <div class="proj-number">04 / PLATFORM</div>
-            <div class="proj-title">iTechnology System</div>
-            <p class="proj-desc">
-              A modular marketplace platform engineered to solve the discovery
-              gap in Rwanda's growing tech ecosystem. iTechnology connects
-              technology seekers with certified specialists through a structured
-              matching engine, enabling SMEs and individuals to access the right
-              expertise without friction. With CCNA III and Laravel expertise
-              now integrated into the platform's scope, iTechnology can evolve
-              into a full Digital Security Compliance consultancy gateway for
-              schools and government-linked organizations.
-            </p>
-            <div class="proj-meta">
-              <span class="proj-tag">Modular Architecture</span>
-              <span class="proj-tag">Platform Engineering</span>
-              <span class="proj-tag">Matching Engine</span>
-            </div>
-            <div class="proj-impact">
-              <strong>B2B</strong> tech marketplace · Scalable expert-matching
-              engine · Government-sector ready
-            </div>
-          </div>
-          <div class="proj-right">
-            <div class="proj-role">Solutions Architect</div>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div>
-            <div class="proj-number">05 / MEDIA</div>
-            <div class="proj-title">
-              Nyina Wa Jambo — Song Management System
-            </div>
-            <p class="proj-desc">
-              A metadata-rich song management and streaming resource platform
-              purpose-built for a Rwandan cultural context. The system manages
-              track metadata, categorization, and streaming resource allocation
-              — providing a structured digital backbone for cultural content
-              that would otherwise remain unorganized. A proof of concept that
-              modern software infrastructure can serve and preserve local
-              creative ecosystems.
-            </p>
-            <div class="proj-meta">
-              <span class="proj-tag">Metadata Engine</span>
-              <span class="proj-tag">Streaming Resources</span>
-              <span class="proj-tag">Content Management</span>
-            </div>
-            <div class="proj-impact">
-              <strong>Cultural</strong> content digitized · Structured metadata
-              layer · Scalable streaming architecture
-            </div>
-          </div>
-          <div class="proj-right">
-            <div class="proj-role">Full-Stack Developer</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CASE STUDIES -->
-    <section id="cases">
-      <div class="section-label">Deep Dives</div>
-      <h2 class="section-title">Engineering Case Studies</h2>
-      <div class="case-tabs">
-        <button class="case-tab active" onclick="switchCase(0)">
-          OTS — Logistics
+    <header>
+      <nav aria-label="Primary">
+        <a href="#hero" class="nav-logo" aria-label="Silas HAKUZWIMANA, back to top">SH<span>.</span></a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+          <span></span><span></span><span></span>
         </button>
-        <button class="case-tab" onclick="switchCase(1)">GS Mareba IMS</button>
-        <button class="case-tab" onclick="switchCase(2)">Network Audit</button>
-      </div>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
 
-      <!-- Case 1: OTS -->
-      <div class="case-panel active" id="case-0">
-        <div class="case-overview">
-          <div class="role-badge">
-            Lead Systems Architect & Backend Developer
-          </div>
-          <h2>Online Transport System — Automating Rwanda's Logistics Layer</h2>
-          <p>
-            Logistics management in Rwanda faced a structural bottleneck: manual
-            vehicle scheduling created fragmented, error-prone data across fleet
-            operations. The OTS was commissioned to replace this entirely with a
-            secure, real-time digital platform.
-          </p>
-          <p>
-            I architected the system around three core pillars: a scalable
-            Laravel backend with custom middleware for secure data handling, a
-            reactive Vue.js + Tailwind CSS dashboard for real-time fleet
-            visualization without page reloads, and DSA-optimized routing
-            algorithms that ensure the system remains fast as operational data
-            grows exponentially.
-          </p>
-          <div class="quote-block">
-            <p>
-              "By integrating modern web frameworks with systematic network
-              security, OTS serves as a benchmark for how local logistics can be
-              transformed through professional software engineering."
-            </p>
-          </div>
-        </div>
-        <div class="case-metrics">
-          <div class="metric-row">
-            <div class="metric-val">100%</div>
-            <div class="metric-info">
-              <h5>Digital Workflow Conversion</h5>
-              <p>
-                Fully transitioned from manual scheduling to an automated
-                digital-first workflow with zero paper dependency.
-              </p>
-            </div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-val">&lt;1s</div>
-            <div class="metric-info">
-              <h5>Query Response Time</h5>
-              <p>
-                Achieved sub-second performance on complex scheduling queries
-                through strategic database indexing and SQL optimization.
-              </p>
-            </div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-val">E2E</div>
-            <div class="metric-info">
-              <h5>Security Architecture</h5>
-              <p>
-                Enterprise-grade authentication and authorization implemented
-                using CCNA-level security principles at the network and
-                application layers.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Case 2: GS Mareba -->
-      <div class="case-panel" id="case-1">
-        <div class="case-overview">
-          <div class="role-badge">Lead Developer & Educational Consultant</div>
-          <h2>GS Mareba IMS — When Code Improves Grades</h2>
-          <p>
-            As an acting teacher, I witnessed firsthand how fragmented paper
-            records delayed performance tracking, stalled reporting cycles, and
-            ultimately cost students the timely interventions they needed. I
-            chose to solve the problem directly.
-          </p>
-          <p>
-            The IMS centralizes student performance data, attendance, and
-            administrative records in a relational MySQL database accessible via
-            a responsive PHP backend. The performance tracking module surfaces
-            at-risk students early, enabling data-driven mentorship before the
-            end of term — not after it.
-          </p>
-          <div class="quote-block">
-            <p>
-              "The GS Mareba IMS demonstrates how targeted software solutions
-              can directly impact educational outcomes. By digitizing the
-              administrative backbone of the school, we freed educators to focus
-              on what matters most: student success."
-            </p>
-          </div>
-        </div>
-        <div class="case-metrics">
-          <div class="metric-row">
-            <div class="metric-val">95%</div>
-            <div class="metric-info">
-              <h5>Student Success Rate</h5>
-              <p>
-                Data-driven mentorship modules contributed directly to achieving
-                a 95% end-of-term success rate across monitored cohorts.
-              </p>
-            </div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-val">↓90%</div>
-            <div class="metric-info">
-              <h5>Reporting Time Reduction</h5>
-              <p>
-                Dramatically reduced end-of-term report generation and record
-                audit time, freeing staff for high-value educational work.
-              </p>
-            </div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-val">0</div>
-            <div class="metric-info">
-              <h5>Paper Dependency</h5>
-              <p>
-                Replaced all manual paper logs with a digital entry system,
-                eliminating human error in student record-keeping entirely.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Case 3: Network Audit -->
-      <div class="case-panel" id="case-2">
-        <div class="case-overview">
-          <div class="role-badge">
-            Infrastructure Specialist & Software Auditor
-          </div>
-          <h2>Enterprise Network & System Audit — 360° SME Optimization</h2>
-          <p>
-            Growing businesses in Kigali accumulate technical debt silently:
-            unsecured networks, legacy PHP applications straining under growing
-            user loads, and mobile-unfriendly interfaces losing customers daily.
-            I identified the need for a combined audit that addresses both the
-            physical network infrastructure and the application layer
-            simultaneously.
-          </p>
-          <p>
-            Using CCNA III standards, I architect secure WAN connections and
-            optimize internal routing protocols. At the application layer,
-            legacy PHP is migrated to Laravel with CSRF protection and Eloquent
-            ORM. Tailwind CSS rebuilds deliver interfaces that are 100%
-            responsive for Rwanda's mobile-primary user base.
-          </p>
-          <div class="quote-block">
-            <p>
-              "You are no longer just building an app for clients — you are
-              securing their entire digital ecosystem. That is the value
-              proposition of a dual-domain engineer."
-            </p>
-          </div>
-        </div>
-        <div class="case-metrics">
-          <div class="metric-row">
-            <div class="metric-val">3×</div>
-            <div class="metric-info">
-              <h5>Capacity Improvement</h5>
-              <p>
-                Systems now support 3× previous user load without performance
-                degradation through DSA-optimized application architecture.
-              </p>
-            </div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-val">0</div>
-            <div class="metric-info">
-              <h5>Critical Vulnerabilities Post-Audit</h5>
-              <p>
-                Network vulnerabilities eliminated through rigorous
-                Cisco-standard security configurations at WAN and VLAN levels.
-              </p>
-            </div>
-          </div>
-          <div class="metric-row">
-            <div class="metric-val">360°</div>
-            <div class="metric-info">
-              <h5>Coverage: Network + App + UI</h5>
-              <p>
-                Single-engagement audit covers infrastructure, backend security,
-                and frontend performance — a unified transformation.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="divider"></div>
-
-    <!-- CONTACT -->
-    <section id="contact">
-      <div class="contact-inner">
-        <div class="section-label">Ready to Build</div>
-        <h2 class="section-title">Let's Engineer<br />Something Significant</h2>
-        <p
-          style="
-            color: var(--muted);
-            font-size: 15px;
-            max-width: 480px;
-            margin: 0 auto 32px;
-            line-height: 1.75;
-          "
-        >
-          Whether you need a full-stack web platform, enterprise network
-          infrastructure, or a complete digital transformation — I bring both
-          the code and the architecture.
+    <main id="main">
+      <!-- HERO -->
+      <section id="hero">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-glow2" aria-hidden="true"></div>
+        <p class="hero-badge">Full-stack software engineer · Kigali, Rwanda · Open to remote work</p>
+        <h1 class="hero-headline">
+          Silas HAKUZWIMANA
+          <span class="hero-role">
+            I build <span class="accent">web applications</span> end to end, and I
+            understand the <span class="accent2">networks</span> they run on.
+          </span>
+        </h1>
+        <p class="hero-sub">
+          I build React and TypeScript front ends and back ends in Python
+          (Django, FastAPI) or Node.js, usually on PostgreSQL. I am the founder
+          of Solertia Novarum Ltd, where I lead development, and a final-year
+          Computer Engineering student at the University of Rwanda — CST. Before
+          university I taught secondary school, where I built my first real
+          system.
         </p>
-        <div class="contact-links-container">
-          <div class="contact-link-group">
-            <span class="stack-cat">Professional Inquiries</span>
-            <a class="contact-email" href="mailto:hakusilas@gmail.com"
-              >hakusilas@gmail.com</a
-            >
-          </div>
-          <div class="contact-link-group">
-            <span class="stack-cat">Academic Verification</span>
-            <a
-              class="contact-email"
-              href="mailto:hakuzwimana_223001019@stud.ur.ac.rw"
-              >hakuzwimana_223001019@stud.ur.ac.rw</a
-            >
-          </div>
-          <div class="contact-link-group">
-            <span class="stack-cat">Phone number</span>
-            <a class="contact-phone" href="tel:+250 783 749 019"
-              >+250 783 749 019</a
-            >
-          </div>
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">See my projects</a>
+          <a href="silas-hakuzwimana-cv.pdf" class="btn-secondary" download>Download CV (PDF)</a>
         </div>
-        <div class="social-links">
-          <a
-            href="https://github.com/SilasHakuzwimana"
-            target="_blank"
-            class="social-link"
-            >GitHub</a
-          >
-          <a
-            href="https://www.linkedin.com/in/silashakuzwimana"
-            target="_blank"
-            class="social-link"
-            >LinkedIn</a
-          >
-          <a
-            href="/silas-hakuzwimana-cv.pdf"
-            target="_blank"
-            class="social-link"
-            >Download CV</a
-          >
-        </div>
-      </div>
-    </section>
+        <ul class="hero-stats">
+          <li class="stat-item">
+            <span class="stat-num">80+</span>
+            <span class="stat-label">Public repositories on GitHub</span>
+          </li>
+          <li class="stat-item">
+            <span class="stat-num">2023</span>
+            <span class="stat-label">Building software professionally since</span>
+          </li>
+          <li class="stat-item">
+            <span class="stat-num">7</span>
+            <span class="stat-label">Courses &amp; certificates completed</span>
+          </li>
+          <li class="stat-item">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Languages spoken</span>
+          </li>
+        </ul>
+      </section>
 
-    <!-- FOOTER -->
+      <!-- ABOUT -->
+      <section id="about">
+        <p class="section-label">About</p>
+        <h2 class="section-title">A short introduction</h2>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am in my fourth year of a
+              <strong>B.Sc. in Computer Engineering at the University of Rwanda,
+              College of Science and Technology</strong> (graduating 2027), where I
+              am also an elected <strong>Class Representative</strong>. Alongside
+              my studies I run two small companies: I am <strong>Founder &amp; CEO
+              of Solertia Novarum Ltd</strong>, a software services, consulting and
+              training company, and <strong>Lead Software Developer at iTechnology
+              Co. LTD</strong>. In both I lead development and take projects from
+              architecture through testing, deployment and maintenance.
+            </p>
+            <p>
+              Before university I worked as an acting teacher:
+              <strong>Mathematics and Physics at GS Kagasa/Ngeruka</strong>, and
+              <strong>Entrepreneurship and Communication Skills at GS Mareba</strong>.
+              Classes I taught reached pass rates of about
+              <span class="highlight">97%</span> at Kagasa and
+              <span class="highlight">95%</span> at Mareba. At Mareba I saw how
+              much time paper records cost teachers, so I built a small PHP and
+              MySQL system to keep student marks and attendance in one place.
+              That project is why I study engineering today.
+            </p>
+            <p>
+              I like work where software and infrastructure meet: knowing how an
+              application behaves on the network it runs on, and building both
+              with security in mind. I am open to full-time roles and
+              internships, remote or on-site.
+            </p>
+          </div>
+          <div class="about-traits">
+            <div class="trait-card">
+              <span class="trait-icon" aria-hidden="true">01</span>
+              <div class="trait-text">
+                <h3>APIs &amp; back ends</h3>
+                <p>
+                  REST APIs, relational schema design,
+                  authentication (JWT, OTP) and role-based access, documented
+                  with OpenAPI.
+                </p>
+              </div>
+            </div>
+            <div class="trait-card">
+              <span class="trait-icon" aria-hidden="true">02</span>
+              <div class="trait-text">
+                <h3>Front ends</h3>
+                <p>React and TypeScript interfaces that work well on phones and in several languages.</p>
+              </div>
+            </div>
+            <div class="trait-card">
+              <span class="trait-icon" aria-hidden="true">03</span>
+              <div class="trait-text">
+                <h3>Networking &amp; security</h3>
+                <p>
+                  Cisco Networking Academy CCNA courses: switching, VLANs, OSPF,
+                  ACLs, NAT and VPN concepts. Web security labs where I exploit and
+                  then fix common vulnerabilities.
+                </p>
+              </div>
+            </div>
+            <div class="trait-card">
+              <span class="trait-icon" aria-hidden="true">04</span>
+              <div class="trait-text">
+                <h3>Communication</h3>
+                <p>
+                  Two years of teaching taught me to explain technical ideas
+                  clearly, and I bring that to documentation and API specs.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <p class="section-label">Skills</p>
+        <h2 class="section-title">Tools I work with</h2>
+        <p class="section-desc">
+          These are the tools I have used in real projects and coursework. Each
+          project below lists its exact stack.
+        </p>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3 class="stack-cat">Back end</h3>
+            <ul class="tech-tags">
+              <li class="tech-tag">Python</li>
+              <li class="tech-tag">Django &amp; DRF</li>
+              <li class="tech-tag">FastAPI</li>
+              <li class="tech-tag">Node.js / Express</li>
+              <li class="tech-tag">Spring Boot (Java)</li>
+              <li class="tech-tag">PHP / Laravel</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <h3 class="stack-cat">Front end</h3>
+            <ul class="tech-tags">
+              <li class="tech-tag">React</li>
+              <li class="tech-tag">TypeScript</li>
+              <li class="tech-tag">JavaScript (ES6+)</li>
+              <li class="tech-tag">Tailwind CSS</li>
+              <li class="tech-tag">Vue.js</li>
+              <li class="tech-tag">Flutter (Dart)</li>
+            </ul>
+          </div>
+          <div class="stack-card data">
+            <h3 class="stack-cat">APIs &amp; data</h3>
+            <ul class="tech-tags">
+              <li class="tech-tag">PostgreSQL</li>
+              <li class="tech-tag">MySQL</li>
+              <li class="tech-tag">MongoDB</li>
+              <li class="tech-tag">Redis</li>
+              <li class="tech-tag">Kafka</li>
+              <li class="tech-tag">REST APIs</li>
+              <li class="tech-tag">JWT / OAuth2 / OTP</li>
+              <li class="tech-tag">Migrations (Flyway)</li>
+            </ul>
+          </div>
+          <div class="stack-card net">
+            <h3 class="stack-cat">Platform &amp; DevOps</h3>
+            <ul class="tech-tags">
+              <li class="tech-tag">Linux (Ubuntu)</li>
+              <li class="tech-tag">Docker / Compose</li>
+              <li class="tech-tag">Git &amp; GitHub</li>
+              <li class="tech-tag">GitHub Actions</li>
+              <li class="tech-tag">Swagger / OpenAPI</li>
+              <li class="tech-tag">Vercel</li>
+            </ul>
+          </div>
+          <div class="stack-card net">
+            <h3 class="stack-cat">Networking &amp; security</h3>
+            <ul class="tech-tags">
+              <li class="tech-tag">Cisco IOS</li>
+              <li class="tech-tag">Packet Tracer</li>
+              <li class="tech-tag">VLANs &amp; OSPF</li>
+              <li class="tech-tag">ACLs &amp; NAT</li>
+              <li class="tech-tag">VPN concepts</li>
+              <li class="tech-tag">OWASP-style web testing</li>
+            </ul>
+          </div>
+          <div class="stack-card data">
+            <h3 class="stack-cat">Practice</h3>
+            <ul class="tech-tags">
+              <li class="tech-tag">Test-driven development</li>
+              <li class="tech-tag">Clean code &amp; SOLID</li>
+              <li class="tech-tag">Code review</li>
+              <li class="tech-tag">Agile / Scrum</li>
+              <li class="tech-tag">scikit-learn &amp; Pandas</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects">
+        <p class="section-label">Projects</p>
+        <h2 class="section-title">Selected work</h2>
+        <p class="section-desc">
+          Most of these have public source code, so you can check the work
+          yourself. Team and coursework projects name the people I built them
+          with.
+        </p>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="proj-head">
+              <span class="proj-kind">Web platform · my company · 2026</span>
+              <span class="proj-status live">Live</span>
+            </div>
+            <h3 class="proj-title">Solertia Novarum Ltd — company platform</h3>
+            <p class="proj-desc">
+              The public website and admin dashboard for my company, Solertia
+              Novarum Ltd. The site is available in eight languages and shows
+              prices in 12 currencies. Staff sign in to the dashboard with a
+              password and an emailed one-time code, backed by server-side
+              sessions. The dashboard collects every enquiry into one inbox and
+              exports reports as PDF, Excel, CSV and Word. The API has automated
+              tests, and the app is packaged with Docker.
+            </p>
+            <ul class="proj-meta">
+              <li class="proj-tag">React 19</li>
+              <li class="proj-tag">TypeScript</li>
+              <li class="proj-tag">Node.js / Express</li>
+              <li class="proj-tag">PostgreSQL</li>
+              <li class="proj-tag">Tailwind CSS</li>
+              <li class="proj-tag">Docker</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://solertia-novarum-platform.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+              <a href="https://github.com/SilasHakuzwimana/solertia-novarum-platform" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="proj-head">
+              <span class="proj-kind">Open-source API · 2025</span>
+              <span class="proj-status">Open source</span>
+            </div>
+            <h3 class="proj-title">Rwanda Administrative Structure API</h3>
+            <p class="proj-desc">
+              A REST API for Rwanda's administrative divisions, from provinces
+              through districts, sectors and cells down to villages. Each level
+              links to its parent in a hierarchical relational model and has its
+              own CRUD endpoints. Access is by API key, responses are cached in
+              Redis, and the PostgreSQL database is hosted on Aiven. Fellow
+              students used it in an academic project.
+            </p>
+            <ul class="proj-meta">
+              <li class="proj-tag">Python</li>
+              <li class="proj-tag">Django</li>
+              <li class="proj-tag">Django REST Framework</li>
+              <li class="proj-tag">PostgreSQL</li>
+              <li class="proj-tag">Redis</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://github.com/SilasHakuzwimana/rwanda-administrative-structure-api" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="proj-head">
+              <span class="proj-kind">Data &amp; ML · team academic project · 2026</span>
+              <span class="proj-status live">Live</span>
+            </div>
+            <h3 class="proj-title">WARS — Water Access &amp; Reporting System</h3>
+            <p class="proj-desc">
+              My part of this team project was the FastAPI back end, which
+              serves water-quality and failure-risk predictions from Random
+              Forest and Extra Trees models with SHAP explanations, and the
+              Kafka pipeline that streams simulated sensor readings through the
+              models into the database.
+            </p>
+            <ul class="proj-meta">
+              <li class="proj-tag">Python</li>
+              <li class="proj-tag">FastAPI</li>
+              <li class="proj-tag">Kafka</li>
+              <li class="proj-tag">PostgreSQL</li>
+              <li class="proj-tag">scikit-learn</li>
+              <li class="proj-tag">SHAP</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://warsplatform.vercel.app" target="_blank" rel="noopener noreferrer">Live site ↗</a>
+              <a href="https://github.com/SilasHakuzwimana/WARS-platform" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="proj-head">
+              <span class="proj-kind">Full-stack · 2025</span>
+              <span class="proj-status">Open source</span>
+            </div>
+            <h3 class="proj-title">JobConnect — recruitment platform</h3>
+            <p class="proj-desc">
+              A MERN job portal with three roles: admin, job seeker and company.
+              An admin approves job posts, and applicants are matched to jobs by
+              their qualifications. Résumés and photos are uploaded through
+              Cloudinary, users get email notifications, and login uses
+              two-factor authentication.
+            </p>
+            <ul class="proj-meta">
+              <li class="proj-tag">React</li>
+              <li class="proj-tag">Node.js / Express</li>
+              <li class="proj-tag">MongoDB</li>
+              <li class="proj-tag">JWT</li>
+              <li class="proj-tag">Cloudinary</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://github.com/SilasHakuzwimana/jobconnect" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="proj-head">
+              <span class="proj-kind">Full-stack · 2026</span>
+              <span class="proj-status">Open source</span>
+            </div>
+            <h3 class="proj-title">LibTrack — multi-school library system</h3>
+            <p class="proj-desc">
+              Library management for several schools in one system, replacing
+              paper logbooks. It has JWT authentication, role-based access,
+              automatic fine calculation and a relational schema of more than 24
+              tables.
+            </p>
+            <ul class="proj-meta">
+              <li class="proj-tag">React 19</li>
+              <li class="proj-tag">PHP 8.3</li>
+              <li class="proj-tag">MySQL 8</li>
+              <li class="proj-tag">Tailwind CSS</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://github.com/SilasHakuzwimana/libtrack" target="_blank" rel="noopener noreferrer">Source ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="proj-head">
+              <span class="proj-kind">Back end + mobile · 2026</span>
+              <span class="proj-status">Open source</span>
+            </div>
+            <h3 class="proj-title">AttendX — hybrid attendance system</h3>
+            <p class="proj-desc">
+              Attendance tracking that works with or without a smartphone.
+              Smartphone check-ins are verified with GPS geofencing, students
+              with basic phones check in by SMS, and dashboards update in real
+              time over WebSockets.
+            </p>
+            <ul class="proj-meta">
+              <li class="proj-tag">Node.js</li>
+              <li class="proj-tag">PostgreSQL</li>
+              <li class="proj-tag">Redis</li>
+              <li class="proj-tag">Prisma</li>
+              <li class="proj-tag">Socket.io</li>
+            </ul>
+            <div class="proj-links">
+              <a href="https://github.com/SilasHakuzwimana/attendX" target="_blank" rel="noopener noreferrer">API source ↗</a>
+              <a href="https://github.com/SilasHakuzwimana/attendx_student_app" target="_blank" rel="noopener noreferrer">Student app ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-title">Earlier projects (2022–2024)</h3>
+        <ul class="course-list">
+          <li>
+            <a href="#cases">GS Mareba Internal Management System</a>
+            <span>PHP and MySQL. A records system for a secondary school, described in the case study below.</span>
+          </li>
+          <li>
+            <a href="https://github.com/SilasHakuzwimana/Parish-Scripture-Reader-Management-App" target="_blank" rel="noopener noreferrer">Parish Scripture Reader Scheduler</a>
+            <span>
+              PHP and MySQL. Assigns readers to Masses based on their
+              availability, emails reminders when a reader is assigned and again
+              two days and one day before, and exports printable PDF plans.
+            </span>
+          </li>
+          <li>
+            <a href="https://github.com/SilasHakuzwimana/nyinawajambo-sms-v1.0.3" target="_blank" rel="noopener noreferrer">Nyina wa Jambo — song management</a>
+            <span>PHP and MySQL. An admin interface for a choir's song library: song details, categories, scheduling and audio links.</span>
+          </li>
+        </ul>
+
+        <h3 class="sub-title">Coursework &amp; labs</h3>
+        <ul class="course-list">
+          <li>
+            <a href="https://github.com/SilasHakuzwimana/pixeldrop-websec-lab" target="_blank" rel="noopener noreferrer">PixelDrop — Web Security Lab</a>
+            <span>
+              A Flask service built twice, once vulnerable and once fixed, to show
+              unrestricted file upload (CWE-434), SSTI (CWE-94) and SSRF
+              (CWE-918), with automated exploit and fix checks. With Emelyne
+              UMURERWA.
+            </span>
+          </li>
+          <li>
+            <a href="https://github.com/SilasHakuzwimana/cellular-network-planning-and-mobility" target="_blank" rel="noopener noreferrer">Cellular Network Planning &amp; Mobility</a>
+            <span>
+              Python simulations of frequency reuse, handover, capacity planning
+              (Erlang B) and a connection state machine. A group project by eight
+              students for Mobile Communications.
+            </span>
+          </li>
+          <li>
+            <a href="https://github.com/SilasHakuzwimana/php-crud-docker" target="_blank" rel="noopener noreferrer">PHP CRUD on Docker</a>
+            <span>Apache, PHP 8.2 and MySQL 8 with Docker Compose, configured through environment variables and named volumes.</span>
+          </li>
+          <li>
+            <a href="https://github.com/SilasHakuzwimana/bank-ledger" target="_blank" rel="noopener noreferrer">Bank Ledger</a>
+            <span>A Java banking application written to practise object-oriented design and JUnit 5 testing.</span>
+          </li>
+        </ul>
+        <p class="more-link">
+          <a href="https://github.com/SilasHakuzwimana?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories on GitHub ↗</a>
+        </p>
+      </section>
+
+      <!-- CASE STUDIES -->
+      <section id="cases">
+        <p class="section-label">Case studies</p>
+        <h2 class="section-title">Two projects in more depth</h2>
+        <div class="case-tabs" role="tablist" aria-label="Case studies">
+          <button class="case-tab active" role="tab" id="tab-0" aria-controls="case-0" aria-selected="true">
+            Solertia Novarum platform
+          </button>
+          <button class="case-tab" role="tab" id="tab-1" aria-controls="case-1" aria-selected="false" tabindex="-1">
+            GS Mareba IMS
+          </button>
+        </div>
+
+        <div class="case-panel active" id="case-0" role="tabpanel" aria-labelledby="tab-0">
+          <div class="case-overview">
+            <p class="role-badge">Founder &amp; lead developer · 2026</p>
+            <h3>Solertia Novarum Ltd — company platform</h3>
+            <h4>The problem</h4>
+            <p>
+              The company needed one site to present its software services,
+              products and training academy to visitors in several countries,
+              and one place for staff to answer every enquiry.
+            </p>
+            <h4>What I built</h4>
+            <p>
+              A React and TypeScript public site with an Express and PostgreSQL
+              back end. It has light and dark themes and forms for projects,
+              academy applications, jobs and partnerships. The admin dashboard
+              collects every submission into one inbox, with replies sent by
+              email, and lets staff manage prices, job openings and
+              announcements.
+            </p>
+            <h4>Technical choices</h4>
+            <p>
+              Sign-in uses a password plus a one-time code sent by email, with
+              server-side sessions, and the API has automated tests. Reports
+              export to PDF, Excel, CSV and Word. The app runs on Vercel or in
+              Docker, and the repository includes user, developer and deployment
+              guides.
+            </p>
+          </div>
+          <div class="case-metrics">
+            <div class="metric-row">
+              <div class="metric-val">8</div>
+              <div class="metric-info">
+                <h5>Interface languages</h5>
+                <p>Including Kinyarwanda, English, French, Kiswahili and Arabic (right-to-left).</p>
+              </div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-val">12</div>
+              <div class="metric-info">
+                <h5>Currencies</h5>
+                <p>Visitors can see prices in their own currency.</p>
+              </div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-val">4</div>
+              <div class="metric-info">
+                <h5>Report formats</h5>
+                <p>PDF, Excel, CSV and Word, exported from the admin dashboard.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="case-panel" id="case-1" role="tabpanel" aria-labelledby="tab-1" hidden>
+          <div class="case-overview">
+            <p class="role-badge">Sole developer · built while working as an acting teacher · 2022–2023</p>
+            <h3>GS Mareba Internal Management System</h3>
+            <h4>The problem</h4>
+            <p>
+              Student marks and attendance at GS Mareba were kept on paper.
+              Writing end-of-term reports took a long time, and it was hard to
+              see which students were falling behind until the term was over.
+            </p>
+            <h4>What I built</h4>
+            <p>
+              A PHP web application with a relational MySQL database. It stores
+              marks, attendance and administrative records in one place, produces
+              term reports, and flags students whose results are dropping so
+              teachers can help them earlier.
+            </p>
+            <h4>Constraints</h4>
+            <p>
+              The users were busy teachers, many of them not comfortable with
+              computers, so screens had to stay simple and data entry had to be
+              fast.
+            </p>
+          </div>
+          <div class="case-metrics">
+            <div class="metric-row">
+              <div class="metric-val">95%</div>
+              <div class="metric-info">
+                <h5>End-of-term pass rate</h5>
+                <p>The pass rate for the classes I taught. Teaching, mentoring and the system all played a part.</p>
+              </div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-val">~90%</div>
+              <div class="metric-info">
+                <h5>Less time on reports (estimate)</h5>
+                <p>My estimate of time saved on end-of-term reports compared with the paper process.</p>
+              </div>
+            </div>
+            <div class="metric-row">
+              <div class="metric-val">1</div>
+              <div class="metric-info">
+                <h5>Single source of records</h5>
+                <p>Marks and attendance moved from separate paper logs into one database.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & EDUCATION -->
+      <section id="experience">
+        <p class="section-label">Experience &amp; Education</p>
+        <h2 class="section-title">Where I have been</h2>
+        <div class="timeline-grid">
+          <div>
+            <h3 class="sub-title">Experience</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-date">Oct 2026 – present</span>
+                <h4>Founder &amp; CEO, Lead Developer</h4>
+                <p class="tl-org">Solertia Novarum Ltd</p>
+                <p>
+                  I founded and run a software services, consulting and training
+                  company, and lead its development.
+                </p>
+              </li>
+              <li>
+                <span class="tl-date">2023 – present</span>
+                <h4>Lead Software Developer</h4>
+                <p class="tl-org">iTechnology Co. LTD (own company)</p>
+                <p>
+                  I lead software development on the company's projects and
+                  take each one from architecture and implementation through
+                  testing, deployment and maintenance.
+                </p>
+              </li>
+              <li>
+                <span class="tl-date">2022 – 2023</span>
+                <h4>Acting Teacher — Mathematics &amp; Physics</h4>
+                <p class="tl-org">GS Kagasa / Ngeruka</p>
+                <p>Taught secondary school Mathematics and Physics. Class pass rates were above 97%.</p>
+              </li>
+              <li>
+                <span class="tl-date">2022 – 2023</span>
+                <h4>Acting Teacher — Entrepreneurship &amp; Communication Skills</h4>
+                <p class="tl-org">GS Mareba / TSS</p>
+                <p>
+                  Taught Entrepreneurship, General Studies and Communication
+                  Skills, with a 95% pass rate. I also built the school's
+                  internal management system.
+                </p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="sub-title">Education</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-date">2023 – 2027 (expected)</span>
+                <h4>B.Sc. Computer Engineering — Year IV</h4>
+                <p class="tl-org">University of Rwanda — College of Science and Technology</p>
+                <p>
+                  Data Structures &amp; Algorithms, Database Systems, Software
+                  Engineering, Distributed Systems, Computer Networks, Mobile
+                  Communications, Web Security. Elected Class Representative.
+                </p>
+              </li>
+              <li>
+                <span class="tl-date">2019 – 2022</span>
+                <h4>Advanced Level — Science stream</h4>
+                <p class="tl-org">Gisenyi College 'Inyemeramihigo'</p>
+                <p>National examination score: 60/60.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS -->
+      <section id="certifications">
+        <p class="section-label">Certifications</p>
+        <h2 class="section-title">Courses &amp; certificates</h2>
+        <p class="section-desc">
+          The three CCNA entries are Cisco Networking Academy courses that
+          prepare students for the CCNA exam. They are course certificates, not
+          the Cisco CCNA certification itself.
+        </p>
+        <div class="table-wrap">
+          <table class="cert-table">
+            <thead>
+              <tr>
+                <th scope="col">Course / certificate</th>
+                <th scope="col">Issuer</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Full-Stack Development — MERN Stack Specialization (16 weeks)</td>
+                <td>Power Learn Project / EMURGO Africa</td>
+                <td><span class="status done">Awarded</span></td>
+              </tr>
+              <tr>
+                <td>CCNA: Introduction to Networks</td>
+                <td>Cisco Networking Academy</td>
+                <td><span class="status done">Awarded</span></td>
+              </tr>
+              <tr>
+                <td>CCNA: Switching, Routing &amp; Wireless Essentials</td>
+                <td>Cisco Networking Academy</td>
+                <td><span class="status done">Awarded</span></td>
+              </tr>
+              <tr>
+                <td>CCNA: Enterprise Networking, Security &amp; Automation</td>
+                <td>Cisco Networking Academy</td>
+                <td><span class="status done">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Cybersecurity Essentials</td>
+                <td>Cisco Networking Academy</td>
+                <td><span class="status done">Awarded</span></td>
+              </tr>
+              <tr>
+                <td>IT Essentials</td>
+                <td>Cisco Networking Academy</td>
+                <td><span class="status done">Awarded</span></td>
+              </tr>
+              <tr>
+                <td>Android Developer</td>
+                <td>Udacity</td>
+                <td><span class="status done">Awarded</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="langs">
+          <strong>Languages:</strong> Kinyarwanda (native) · English (fluent) ·
+          French (beginner) · Kiswahili (beginner)
+        </p>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact">
+        <div class="contact-inner">
+          <p class="section-label">Contact</p>
+          <h2 class="section-title">Let's talk</h2>
+          <p class="contact-lead">
+            I am open to full-time roles, internships and freelance projects,
+            remote (UTC+2) or on-site in Kigali. Email is the best way to reach
+            me.
+          </p>
+          <div class="contact-links-container">
+            <div class="contact-link-group">
+              <span class="stack-cat">Email</span>
+              <a class="contact-link" href="mailto:hakusilas@gmail.com">hakusilas@gmail.com</a>
+            </div>
+            <div class="contact-link-group">
+              <span class="stack-cat">University email</span>
+              <a class="contact-link small" href="mailto:hakuzwimana_223001019@stud.ur.ac.rw">hakuzwimana_223001019@stud.ur.ac.rw</a>
+            </div>
+            <div class="contact-link-group">
+              <span class="stack-cat">Phone</span>
+              <a class="contact-link small" href="tel:+250783749019">+250 783 749 019</a>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/SilasHakuzwimana" target="_blank" rel="noopener noreferrer" class="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/silashakuzwimana" target="_blank" rel="noopener noreferrer" class="social-link">LinkedIn</a>
+            <a href="silas-hakuzwimana-cv.pdf" class="social-link" download>Download CV</a>
+          </div>
+          <p class="references-note">References are available on request.</p>
+        </div>
+      </section>
+    </main>
+
     <footer>
-      <p>
-        © <span id="footerYear"></span> Silas HAKUZWIMANA. All systems
-        operational.
-      </p>
-      <div class="footer-logo">SH<span>.</span></div>
-      <p
-        style="
-          font-family: &quot;JetBrains Mono&quot;, monospace;
-          font-size: 11px;
-        "
-      >
-        Kigali, Rwanda · UR-CST
-      </p>
+      <p>© <span id="footerYear">2026</span> Silas HAKUZWIMANA</p>
+      <a href="#hero" class="footer-logo" aria-label="Back to top">SH<span>.</span></a>
+      <p class="mono">Kigali, Rwanda</p>
     </footer>
 
-    <script src="/js/portfolio-js.js"></script>
+    <script src="js/portfolio-js.js" defer></script>
   </body>
 </html>

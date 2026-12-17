@@ -1,147 +1,69 @@
-# Silas HAKUZWIMANA — Personal Portfolio & CV
+# Silas HAKUZWIMANA — Portfolio
 
-> Full-Stack Software Engineer · Network Infrastructure Specialist · UR-CST Year III
+Personal portfolio website of Silas HAKUZWIMANA, full-stack software engineer
+in Kigali, Rwanda, and Computer Engineering student at the University of
+Rwanda — College of Science and Technology.
 
----
+**Live site:** https://silas-portfolio-sooty.vercel.app
 
-## Overview
-
-This repository contains the complete personal branding assets for **Silas HAKUZWIMANA** — a dual-domain engineer specializing in full-stack software development and Cisco-certified enterprise network infrastructure (CCNA I–III).
-
-The project includes:
-
-- A fully engineered single-page **portfolio website** (HTML/CSS/JS)
-- A professionally formatted **CV** (`.docx`)
-
----
-
-## Repository Structure
+## Contents
 
 ```
 /
-├── index.html                    # Single-page portfolio website
-├── Silas_HAKUZWIMANA_CV.docx     # Professional CV (Word format)
-└── README.md                     # This file
+├── index.html                  # Single-page site
+├── css/portfolio-css.css       # Styles
+├── js/portfolio-js.js          # Mobile menu, case-study tabs, scroll reveal, footer year
+├── silas-hakuzwimana-cv.pdf    # CV linked from the site
+└── README.md
 ```
 
----
+The site is plain HTML, CSS and JavaScript with no build step. The only
+external resource is Google Fonts (Syne, DM Sans, JetBrains Mono).
 
-## Portfolio Website (`index.html`)
+## Sections
 
-A dark-themed, single-page portfolio built with vanilla HTML, CSS, and JavaScript. No frameworks or build tools required — open directly in any browser.
+| Section          | What it shows                                                            |
+| ---------------- | ------------------------------------------------------------------------ |
+| Hero             | Name, role, short introduction, links to projects and CV                 |
+| About            | Background: studies, current role, teaching experience                   |
+| Skills           | Tools grouped by area                                                    |
+| Projects         | Selected projects with stack, status and links to live sites and source  |
+| Case studies     | Solertia Novarum platform and GS Mareba IMS in more depth                |
+| Experience       | Work and education timeline                                              |
+| Certifications   | Courses and certificates with issuer and status                          |
+| Contact          | Email, phone, GitHub, LinkedIn, CV                                       |
 
-### Sections
+## Content principles
 
-| Section          | Description                                                                                       |
-| ---------------- | ------------------------------------------------------------------------------------------------- |
-| **Hero**         | Headline, tagline, stats strip (5 projects, 95% success rate, CCNA I–III, 3× capacity gains)      |
-| **About**        | Background narrative connecting teaching, Class Rep, and engineering identity                     |
-| **Stack**        | 6-card technical skills grid across Frontend, Backend, Networking, DevOps, Data, and Architecture |
-| **Projects**     | 5 deployed solutions with impact metrics                                                          |
-| **Case Studies** | Tabbed deep-dives: OTS, GS Mareba IMS, and Enterprise Network Audit                               |
-| **Contact**      | Email and social links                                                                            |
+- Every project links to its source code or live site where one exists.
+- Team and coursework projects name the people they were built with.
+- Numbers are stated with their context (for example, pass rates are for the
+  classes taught; time savings are marked as estimates).
+- Cisco Networking Academy CCNA courses are described as course certificates,
+  not as the Cisco CCNA certification.
 
-### Design System
+## Run locally
 
-| Token         | Value             | Usage                   |
-| ------------- | ----------------- | ----------------------- |
-| Background    | `#0a0c0f`         | Page base               |
-| Surface       | `#1a2233`         | Cards                   |
-| Accent Green  | `#00e5a0`         | Primary CTA, highlights |
-| Accent Blue   | `#0066ff`         | Networking domain       |
-| Accent Orange | `#ff6b35`         | Data domain             |
-| Heading Font  | Syne (800)        | All display text        |
-| Body Font     | DM Sans (300/400) | Prose                   |
-| Mono Font     | JetBrains Mono    | Labels, tags, badges    |
-
-### Customization Checklist
-
-Before deploying, update the following in `index.html`:
-
-- [ ] Replace `silas.hakuzwimana@ur.ac.rw` with your real email address
-- [ ] Replace `#` hrefs on GitHub and LinkedIn social links
-- [ ] Update the `Download CV` link to point to your hosted `.docx` or `.pdf`
-
-### Deployment
-
-The portfolio is a single static HTML file. Deploy to any static host:
+Open `index.html` in a browser, or serve the folder:
 
 ```bash
-# Netlify (drag & drop index.html into app.netlify.com)
-# Vercel
-npx vercel deploy index.html
-
-# GitHub Pages
-# Push index.html to a repo, enable Pages in Settings → Pages
+python3 -m http.server 8000
+# then open http://localhost:8000
 ```
 
----
+## Deploy
 
-## CV (`Silas_HAKUZWIMANA_CV.docx`)
+The site is deployed on Vercel as a static site. Any static host works
+(GitHub Pages, Netlify): upload the repository contents as they are.
 
-A structured, ATS-compatible Word document generated programmatically using the `docx` npm package.
+## Accessibility
 
-### CV Sections
-
-1. Name, tagline & contact bar
-2. Professional Summary
-3. Technical Skills (4-column table)
-4. Projects & Engineering Impact (5 projects)
-5. Professional Experience
-6. Education & Certifications (CCNA I–III table)
-7. Key Achievements
-8. Languages
-
-### Customization Checklist
-
-- [ ] Update email address in the contact bar
-- [ ] Add LinkedIn profile URL
-- [ ] Add GitHub profile URL
-- [ ] Verify date ranges on experience entries
-- [ ] Export to PDF before sending (File → Save As → PDF in Word or LibreOffice)
-
-### Regenerating the CV
-
-The CV is generated from `/generate_cv.js`. To regenerate after edits:
-
-```bash
-npm install -g docx
-node generate_cv.js
-# Output: Silas_HAKUZWIMANA_CV.docx
-```
-
----
-
-## Tech Stack (This Project)
-
-| Layer         | Technology                                   |
-| ------------- | -------------------------------------------- |
-| Portfolio UI  | HTML5, CSS3 (custom properties), Vanilla JS  |
-| Fonts         | Google Fonts (Syne, DM Sans, JetBrains Mono) |
-| Animations    | CSS `@keyframes` + `IntersectionObserver`    |
-| CV Generation | Node.js · `docx` npm package                 |
-| Validation    | `docx` schema validator                      |
-
----
-
-## Projects Featured
-
-| #   | Project                       | Domain          | Stack                       |
-| --- | ----------------------------- | --------------- | --------------------------- |
-| 01  | Online Transport System (OTS) | Logistics       | Laravel, Vue.js, PostgreSQL |
-| 02  | GS Mareba IMS                 | Education       | PHP, MySQL, Bootstrap       |
-| 03  | Mass Reader Scheduler         | Community       | Modern Web, Secure APIs     |
-| 04  | iTechnology System            | Marketplace     | Modular Architecture        |
-| 05  | Nyina Wa Jambo                | Media / Culture | CMS, Metadata Engine        |
-
----
+- Skip link, semantic landmarks and heading order
+- Keyboard-operable mobile menu and case-study tabs (ARIA tab pattern)
+- Text contrast meets WCAG AA
+- Animations are turned off when the visitor prefers reduced motion
 
 ## Contact
 
-**Silas HAKUZWIMANA**  
-Kigali, Rwanda · University of Rwanda — CST  
-hakusilas@gmail.com || hakuzwimana_223001019@stud.ur.ac.rw
-
----
-
-_Built with precision. Engineered for impact._
+hakusilas@gmail.com · [GitHub](https://github.com/SilasHakuzwimana) ·
+[LinkedIn](https://www.linkedin.com/in/silashakuzwimana)

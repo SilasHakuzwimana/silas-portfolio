@@ -1,35 +1,81 @@
-// Dynamic footer year
+// Footer year
+const yearEl = document.getElementById("footerYear");
+if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-document.getElementById('footerYear').innerText= new Date().getFullYear('Y')
-
-function switchCase(idx) {
-  document
-    .querySelectorAll(".case-tab")
-    .forEach((t, i) => t.classList.toggle("active", i === idx));
-  document
-    .querySelectorAll(".case-panel")
-    .forEach((p, i) => p.classList.toggle("active", i === idx));
+// Mobile navigation
+const navToggle = document.querySelector(".nav-toggle");
+const navLinks = document.getElementById("nav-links");
+if (navToggle && navLinks) {
+  const setOpen = (open) => {
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    navLinks.classList.toggle("open", open);
+  };
+  navToggle.addEventListener("click", () =>
+    setOpen(navToggle.getAttribute("aria-expanded") !== "true"),
+  );
+  navLinks.addEventListener("click", (e) => {
+    if (e.target.closest("a")) setOpen(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setOpen(false);
+  });
 }
 
-// Subtle scroll fade-in
-const obs = new IntersectionObserver(
-  (entries) => {
-    entries.forEach((e) => {
-      if (e.isIntersecting) {
-        e.target.style.opacity = "1";
-        e.target.style.transform = "translateY(0)";
-      }
-    });
-  },
-  { threshold: 0.1 },
-);
+// Case study tabs (ARIA tab pattern)
+const tabs = Array.from(document.querySelectorAll(".case-tab"));
+const panels = Array.from(document.querySelectorAll(".case-panel"));
 
-document
-  .querySelectorAll(".project-card, .stack-card, .trait-card, .metric-row")
-  .forEach((el) => {
-    el.style.opacity = "0";
-    el.style.transform = "translateY(20px)";
-    el.style.transition =
-      "opacity 0.5s ease, transform 0.5s ease, border-color 0.3s, box-shadow 0.3s";
-    obs.observe(el);
+function selectTab(idx, focus = false) {
+  tabs.forEach((tab, i) => {
+    const active = i === idx;
+    tab.classList.toggle("active", active);
+    tab.setAttribute("aria-selected", String(active));
+    tab.tabIndex = active ? 0 : -1;
+    if (active && focus) tab.focus();
   });
+  panels.forEach((panel, i) => {
+    const active = i === idx;
+    panel.classList.toggle("active", active);
+    panel.hidden = !active;
+  });
+}
+
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => selectTab(i));
+  tab.addEventListener("keydown", (e) => {
+    const keys = { ArrowRight: 1, ArrowLeft: -1 };
+    if (e.key in keys) {
+      e.preventDefault();
+      selectTab((i + keys[e.key] + tabs.length) % tabs.length, true);
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      selectTab(0, true);
+    } else if (e.key === "End") {
+      e.preventDefault();
+      selectTab(tabs.length - 1, true);
+    }
+  });
+});
+
+// Fade cards in as they scroll into view (skipped for reduced motion)
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!reduceMotion && "IntersectionObserver" in window) {
+  const obs = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.1 },
+  );
+  document
+    .querySelectorAll(".project-card, .stack-card, .trait-card, .metric-row, .timeline li")
+    .forEach((el) => {
+      el.classList.add("reveal");
+      obs.observe(el);
+    });
+}
