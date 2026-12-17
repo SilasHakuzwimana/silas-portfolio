@@ -1,72 +1,81 @@
-document.addEventListener("DOMContentLoaded", () => {
-  
-  // 1. Dynamic footer year (Fixed)
-  const footerYear = document.getElementById('footerYear');
-  if (footerYear) {
-    footerYear.textContent = new Date().getFullYear();
-  }
+// Footer year
+const yearEl = document.getElementById("footerYear");
+if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-  // 2. Case Study Tab Switcher
-  window.switchCase = function(index) {
-    const tabs = document.querySelectorAll(".case-tab");
-    const panels = document.querySelectorAll(".case-panel");
-
-    // Remove active class and reset ARIA attributes
-    tabs.forEach((tab) => {
-      tab.classList.remove("active");
-      tab.setAttribute("aria-selected", "false");
-    });
-    panels.forEach((panel) => panel.classList.remove("active"));
-
-    // Add active class to the clicked tab and its corresponding panel
-    if (tabs[index]) {
-      tabs[index].classList.add("active");
-      tabs[index].setAttribute("aria-selected", "true");
-    }
-    
-    const targetPanel = document.getElementById(`case-${index}`);
-    if (targetPanel) {
-      targetPanel.classList.add("active");
-    }
+// Mobile navigation
+const navToggle = document.querySelector(".nav-toggle");
+const navLinks = document.getElementById("nav-links");
+if (navToggle && navLinks) {
+  const setOpen = (open) => {
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    navLinks.classList.toggle("open", open);
   };
+  navToggle.addEventListener("click", () =>
+    setOpen(navToggle.getAttribute("aria-expanded") !== "true"),
+  );
+  navLinks.addEventListener("click", (e) => {
+    if (e.target.closest("a")) setOpen(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setOpen(false);
+  });
+}
 
-  // 3. Optional: Horizontal scroll for the 6-tab navigation bar using mouse wheel
-  const tabContainer = document.querySelector(".case-tabs");
-  if (tabContainer) {
-    tabContainer.addEventListener("wheel", (evt) => {
-      // Only scroll horizontally if the container is actually overflowing
-      if (tabContainer.scrollWidth > tabContainer.clientWidth) {
-        evt.preventDefault();
-        tabContainer.scrollLeft += evt.deltaY;
-      }
-    }, { passive: false });
-  }
+// Case study tabs (ARIA tab pattern)
+const tabs = Array.from(document.querySelectorAll(".case-tab"));
+const panels = Array.from(document.querySelectorAll(".case-panel"));
 
-  // 4. Subtle scroll fade-in
+function selectTab(idx, focus = false) {
+  tabs.forEach((tab, i) => {
+    const active = i === idx;
+    tab.classList.toggle("active", active);
+    tab.setAttribute("aria-selected", String(active));
+    tab.tabIndex = active ? 0 : -1;
+    if (active && focus) tab.focus();
+  });
+  panels.forEach((panel, i) => {
+    const active = i === idx;
+    panel.classList.toggle("active", active);
+    panel.hidden = !active;
+  });
+}
+
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => selectTab(i));
+  tab.addEventListener("keydown", (e) => {
+    const keys = { ArrowRight: 1, ArrowLeft: -1 };
+    if (e.key in keys) {
+      e.preventDefault();
+      selectTab((i + keys[e.key] + tabs.length) % tabs.length, true);
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      selectTab(0, true);
+    } else if (e.key === "End") {
+      e.preventDefault();
+      selectTab(tabs.length - 1, true);
+    }
+  });
+});
+
+// Fade cards in as they scroll into view (skipped for reduced motion)
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!reduceMotion && "IntersectionObserver" in window) {
   const obs = new IntersectionObserver(
     (entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) {
-          e.target.style.opacity = "1";
-          e.target.style.transform = "translateY(0)";
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          obs.unobserve(entry.target);
         }
       });
     },
-    { threshold: 0.1 }
+    { threshold: 0.1 },
   );
-
-  const animatedElements = document.querySelectorAll(".project-card, .stack-card, .trait-card, .metric-row");
-  
-  animatedElements.forEach((el) => {
-    if (!el) return; // Safety check
-    
-    // Initial state
-    el.style.opacity = "0";
-    el.style.transform = "translateY(20px)";
-    el.style.transition = "opacity 0.5s ease, transform 0.5s ease, border-color 0.3s, box-shadow 0.3s";
-    
-    // Observe element
-    obs.observe(el);
-  });
-
-});
+  document
+    .querySelectorAll(".project-card, .stack-card, .trait-card, .metric-row, .timeline li")
+    .forEach((el) => {
+      el.classList.add("reveal");
+      obs.observe(el);
+    });
+}
